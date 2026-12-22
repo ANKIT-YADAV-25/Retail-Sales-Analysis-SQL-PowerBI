@@ -39,20 +39,6 @@ The project consists of two dashboard pages:
 
 MySQL was used to analyse the retail dataset and solve business-related questions.
 
-### SQL Concepts Used
-
-- SELECT and WHERE
-- Aggregate Functions (SUM, COUNT, AVG)
-- GROUP BY and HAVING
-- ORDER BY
-- INNER JOIN
-- LEFT JOIN
-- RIGHT JOIN
-- Subqueries
-- Common Table Expressions (CTEs)
-- CASE statements
-- Window Functions
-
 ### Business Questions Solved
 
 1. What is the total number of customers?
