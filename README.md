@@ -133,5 +133,7 @@ Through this project, I demonstrated:
 
 This project helped me understand how SQL and Power BI can work together to analyse retail business data.
 
-By using SQL for querying and analysis and Power BI for interactive visualisation, I explored sales performance, customer behaviour, product performance and business trends.
+By using SQL for querying and analysis and Power BI for interactive visualisation, I explored sales performance, customer behaviour, product performance and business trend
+## 📊 Power BI Dashboard
 
+[View / Download Power BI Dashboard](PowerBI/E.commecr.pbix)
