@@ -127,6 +127,11 @@ Based on the Power BI dashboard:
 
 8. **Monthly Trends:** Revenue shows a declining trend during the later months compared with the beginning of the year.
 
+
+## 📊 Power BI Dashboard
+![Sales Overview](sales_overview.jpg)
+![Customer Analysis](customer_product.jpg)
+
 ## 📈 Skills Demonstrated
 
 Through this project, I demonstrated:
@@ -146,6 +151,4 @@ Through this project, I demonstrated:
 This project helped me understand how SQL and Power BI can work together to analyse retail business data.
 
 By using SQL for querying and analysis and Power BI for interactive visualisation, I explored sales performance, customer behaviour, product performance and business trend
-## 📊 Power BI Dashboard
-![Sales Overview](sales_overview.jpg)
-![Customer Analysis](customer_product.jpg)
+
